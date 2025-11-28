@@ -1,0 +1,63 @@
+.rehab-section {
+    background-color: var(--color-secondary);
+}
+
+.rehab-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+}
+
+.rehab-card {
+    background-color: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.rehab-card h3 {
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-md);
+}
+
+.rehab-features {
+    margin-top: var(--spacing-md);
+}
+
+.rehab-features li {
+    margin-bottom: var(--spacing-sm);
+    font-size: 1.1rem;
+}
+
+.rehab-manager {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.manager-info h4 {
+    color: var(--color-accent);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+.manager-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.manager-message {
+    font-style: italic;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .rehab-content {
+        grid-template-columns: 1fr;
+    }
+}
